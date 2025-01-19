@@ -16,7 +16,7 @@ When reporting a bug, the more details you provide, the easier it will be to fix
 
 The log file is crucial for diagnosing the issue. Don’t worry if you’re unsure about some of the details, the log file is usually enough. You can find `log.txt` in the following directory:
 
-`Documents\My Games\FarmingSimulator2025\log.txt` or `C:\Users\<your name>\Documents\My Games\FarmingSimulator2025\log.txt`
+`C:\Users\<your name>\Documents\My Games\FarmingSimulator2025\log.txt`
 
 Attach this file to your bug report. Do not copy and paste the text or it will be truncated.
 
